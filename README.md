@@ -31,7 +31,13 @@ I am a software engineer and former team lead. At Kent, I led development of mun
 
 Public, non-fork repositories ranked by stars, then recent push date.
 
-The atlas will populate after its first workflow run.
+- [TFT-Enigma](https://github.com/ABDULHAMIT-KAHYA/TFT-Enigma) — C++ · ★ 0
+- [delta-stream](https://github.com/ABDULHAMIT-KAHYA/delta-stream) — Rust · ★ 0
+- [CaffeHagen](https://github.com/ABDULHAMIT-KAHYA/CaffeHagen) — TypeScript · ★ 0
+- [impact-portfolio](https://github.com/ABDULHAMIT-KAHYA/impact-portfolio) — Unspecified language · ★ 0
+- [InkMotion](https://github.com/ABDULHAMIT-KAHYA/InkMotion) — Python · ★ 0
+- [ReadMe](https://github.com/ABDULHAMIT-KAHYA/ReadMe) — Unspecified language · ★ 0
+- [REM](https://github.com/ABDULHAMIT-KAHYA/REM) — JavaScript · ★ 0
 <!-- ATLAS:END -->
 
 ## The next frontier
